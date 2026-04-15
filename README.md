@@ -1,7 +1,7 @@
 # 👋 Hi, I'm Azizbek
 
 💻 Full-Stack Developer (in progress)
-🚀 Passionate about building modern web apps
+🚀 Passionate about building modern web sites
 📍 Uzbekistan
 
 ---
