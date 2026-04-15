@@ -43,7 +43,7 @@
 
 ## 🔥 Streak
 
-![GitHub Streak](https://streak-stats.demolab.com?user=USERNAME\&theme=tokyonight)
+![GitHub Streak](https://streak-stats.demolab.com?user=begmurodovich-fullstack\&theme=tokyonight)
 
 ---
 
