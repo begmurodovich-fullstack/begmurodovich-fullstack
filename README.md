@@ -1,16 +1,69 @@
-## Hi there 👋
+# 👋 Hi, I'm Azizbek
 
-<!--
-**begmurodovich-fullstack/begmurodovich-fullstack** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Full-Stack Developer (in progress)
+🚀 Passionate about building modern web apps
+📍 Uzbekistan
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧠 About Me
+
+* 🌱 Currently learning: **Frontend & Full-Stack Development**
+* ⚡ Focus: HTML, CSS, JavaScript, React
+* 🎯 Goal: Become a professional Full-Stack Developer
+* 💡 Love creating UI/UX and real projects
+
+---
+
+## 🛠️ Tech Stack
+
+💻 Frontend:
+
+* HTML5
+* CSS3
+* JavaScript (ES6+)
+
+⚛️ Frameworks:
+
+* React (learning...)
+
+🧰 Tools:
+
+* VS Code
+* Git & GitHub
+* Figma
+
+---
+
+## 📊 GitHub Stats
+
+![Azizbek's GitHub stats](https://github-readme-stats.vercel.app/api?username=USERNAME\&show_icons=true\&theme=tokyonight)
+
+---
+
+## 🔥 Streak
+
+![GitHub Streak](https://streak-stats.demolab.com?user=USERNAME\&theme=tokyonight)
+
+---
+
+## 📫 Contact Me
+
+* 📱 Telegram: https://t.me/begmurodovich1303
+* 📸 Instagram: https://www.instagram.com/__begmurodovich__
+
+---
+
+## 🚀 Projects
+
+* 🌤️ Weather App
+* 📝 Todo App
+* 🎮 Game Score Tracker
+
+---
+
+## ✨ Fun Fact
+
+> I turn coffee ☕ into code 💻
+
+---
